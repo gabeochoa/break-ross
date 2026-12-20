@@ -6,6 +6,8 @@
 #include <afterhours/src/library.h>
 #include <afterhours/src/singleton.h>
 
+inline constexpr const char *APP_NAME = "Break Ross";
+
 SINGLETON_FWD(Preload)
 struct Preload {
   SINGLETON(Preload)

@@ -30,7 +30,7 @@ static void load_gamepad_mappings() {
 Preload::Preload() {}
 
 Preload &Preload::init(const char *title) {
-  files::init("Prime Pressure", "resources");
+  files::init(APP_NAME, "resources");
 
   int width = Settings::get().get_screen_width();
   int height = Settings::get().get_screen_height();

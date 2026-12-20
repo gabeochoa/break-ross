@@ -54,7 +54,7 @@ int main(int argc, char *argv[]) {
     Settings::get().load_save_file(screenWidth, screenHeight);
 
     Preload::get() //
-        .init("Break Ross")
+        .init(APP_NAME)
         .make_singleton();
     Settings::get().refresh_settings();
 
@@ -72,7 +72,7 @@ int main(int argc, char *argv[]) {
   Settings::get().load_save_file(screenWidth, screenHeight);
 
   Preload::get() //
-      .init("Break Ross")
+      .init(APP_NAME)
       .make_singleton();
   Settings::get().refresh_settings();
 
